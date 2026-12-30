@@ -47,7 +47,9 @@ Top 10 Products by Sales: Focuses on high-revenue items.
 Sales by Days and Hours: Informs peak hours for better resource allocation.
 Visualization:
 Data Marts connected to Power BI for creating dynamic dashboards to visualize trends and performance.
-<img width="1012" height="616" alt="Screenshot (767)" src="https://github.com/user-attachments/assets/30207def-5090-4232-978d-6928cc6f38c3" />
+<img width="1009" height="610" alt="Dashboard Preview" src="https://github.com/user-attachments/assets/c0779edf-d173-4ea2-9806-e6faceae3af6" />
+
+
 
 
 
